@@ -1,0 +1,18 @@
+{
+  "images": 6,
+  "border_width": 8,
+  "border": {
+    "pixels": 47616,
+    "changed": 12362,
+    "absolute_sum": 165702,
+    "changed_percent": 25.9619,
+    "mean_absolute_difference": 3.48
+  },
+  "interior": {
+    "pixels": 345600,
+    "changed": 220,
+    "absolute_sum": 220,
+    "changed_percent": 0.0637,
+    "mean_absolute_difference": 0.0006
+  }
+}
