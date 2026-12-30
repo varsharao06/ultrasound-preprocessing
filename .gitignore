@@ -9,3 +9,7 @@
 !/augmentation_counts.json
 !/test_augmentation.py
 !/AUGMENTATION.md
+!/MASKS.md
+!/text_masks.py
+!/test_text_masks.py
+!/mask_counts.json
