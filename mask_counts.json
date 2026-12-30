@@ -1,0 +1,20 @@
+{
+  "panels": 6,
+  "pixels": 867933,
+  "both": 4641,
+  "fixed": {
+    "selected": 9080,
+    "changed": 9050,
+    "absolute_change": 371055
+  },
+  "otsu_before_dilation": {
+    "selected": 36485,
+    "changed": 36411,
+    "absolute_change": 1104308
+  },
+  "otsu_dilated": {
+    "selected": 74493,
+    "changed": 73861,
+    "absolute_change": 2732558
+  }
+}
