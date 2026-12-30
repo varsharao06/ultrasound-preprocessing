@@ -5,3 +5,7 @@
 !/preprocess.py
 !/test_review.py
 !/recorded.json
+!/augmentation.py
+!/augmentation_counts.json
+!/test_augmentation.py
+!/AUGMENTATION.md

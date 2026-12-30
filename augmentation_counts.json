@@ -1,0 +1,30 @@
+{
+  "default": {
+    "panels": 6,
+    "pixels": 867933,
+    "flip_twice_exact": 6,
+    "rotation_outside": 66378,
+    "outside_changed": 38764,
+    "interior_changed": 43,
+    "interior_max_delta": 1,
+    "black_before": 247172,
+    "white_before": 1274,
+    "newly_white": 115412,
+    "white_after": 116686,
+    "ipp_enabled": true
+  },
+  "without_ipp": {
+    "panels": 6,
+    "pixels": 867933,
+    "flip_twice_exact": 6,
+    "rotation_outside": 66378,
+    "outside_changed": 38764,
+    "interior_changed": 0,
+    "interior_max_delta": 0,
+    "black_before": 247172,
+    "white_before": 1274,
+    "newly_white": 115412,
+    "white_after": 116686,
+    "ipp_enabled": false
+  }
+}
